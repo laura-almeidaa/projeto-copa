@@ -1,0 +1,121 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Corpo */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('https://wallpapers4screen.com/Uploads/18-9-2025/88823/thumb2-2026-3d-numbers-on-soccer-field-2026-fifa-world-cup-4k-2026-concepts-happy-new-year-2026.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: #f5f5f5;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+/* Container */
+.container {
+  background: rgba(28, 28, 28, 0.9); /* Transparência para ver o fundo */
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.7);
+  width: 420px;
+  text-align: center;
+  animation: fadeIn 1s ease-in-out;
+}
+
+/* Animação */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Título */
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 20px;
+  color: #00c6ff;
+  text-shadow: 0 0 10px rgba(0,198,255,0.7);
+}
+
+/* Labels e inputs */
+label {
+  display: block;
+  text-align: left;
+  margin: 10px 0 5px;
+  font-weight: bold;
+  color: #ddd;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 1rem;
+  background: #2c2c2c;
+  color: #f5f5f5;
+  transition: 0.3s;
+}
+
+input:focus {
+  outline: none;
+  background: #333;
+  border: 2px solid #00c6ff;
+}
+
+/* Botão */
+button {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: #fff;
+  font-weight: bold;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 100%;
+  margin-top: 10px;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,198,255,0.6);
+}
+
+/* Área de resultado */
+#resultado {
+  margin-top: 20px;
+  background: rgba(44, 44, 44, 0.9);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+  box-shadow: inset 0 0 10px rgba(0,198,255,0.3);
+}
+
+#resultado p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+/* Barra de progresso */
+.progress-container {
+  margin-top: 15px;
+  background: #444;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 20px;
+}
+
+.progress-bar {
+  height: 100%;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  width: 0%;
+  transition: width 0.6s ease-in-out;
+}
